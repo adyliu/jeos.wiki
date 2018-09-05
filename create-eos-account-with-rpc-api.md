@@ -836,3 +836,5 @@ result
 now we got the transaction at: [https://eospark.com/Jungle/tx/b3e94392b2f2b3dfca4eab15aa5ccf38036a9ba572703a73868de501f3125bc8](https://eospark.com/Jungle/tx/b3e94392b2f2b3dfca4eab15aa5ccf38036a9ba572703a73868de501f3125bc8)
 
 ![create-account.png](create-account.png)
+
+[create-eos-account-with-rpc-api.pdf](create-eos-account-with-rpc-api.pdf)
